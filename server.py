@@ -8,7 +8,7 @@ def webhook():
     data = request.get_json(silent=True) or {}
 
     print("\n" + "="*60)
-    print("📩 SNOW webhook hit at:", datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+    print("SserviceNow webhook hit at:", datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
     print("Headers:", dict(request.headers))
     print("Payload:", data)
     print("="*60)
@@ -17,7 +17,7 @@ def webhook():
 
 @app.route("/", methods=["GET"])
 def home():
-    return "✅ Flask webhook server is running", 200
+    return "Webhook server is running", 200
 
 if __name__ == "__main__":
     app.run(port=5000, debug=True)
